@@ -1,0 +1,90 @@
+1  <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tourist Translator</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- ===== Navigation Bar ===== -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Tourist<span>Translator</span></a>
+      <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="translator.html" class="nav-link active">Translator</a>
+      </nav>
+      <button class="menu-btn" aria-label="menu">☰</button>
+    </div>
+  </header>
+
+  <!-- ===== Translator Section ===== -->
+  <main class="container translator-page">
+    <section class="translator-card">
+      <h2>Real-time Translator</h2>
+
+      <div class="row">
+        <label for="fromLang">From</label>
+        <select id="fromLang">
+          <option value="en">English</option>
+          <option value="hi">Hindi</option>
+          <option value="te">Telugu</option>
+          <option value="fr">French</option>
+          <option value="es">Spanish</option>
+          <option value="de">German</option>
+        </select>
+
+        <label for="toLang">To</label>
+        <select id="toLang">
+          <option value="te">Telugu</option>
+          <option value="en">English</option>
+          <option value="hi">Hindi</option>
+          <option value="fr">French</option>
+          <option value="es">Spanish</option>
+          <option value="de">German</option>
+        </select>
+      </div>
+
+      <textarea id="inputText" rows="4" placeholder="Type a sentence or a common phrase..."></textarea>
+
+      <div class="outputs">
+        <div class="output-block">
+          <h4>Translation</h4>
+          <div id="translatedText" class="box">—</div>
+        </div>
+        <div class="output-block">
+          <h4>Pronunciation</h4>
+          <div class="controls">
+            <button id="speakBtn" class="btn">🔊 Speak</button>
+            <button id="copyBtn" class="btn">📋 Copy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="quick-phrases">
+        <h4>Quick Phrases</h4>
+        <div class="phrase-list">
+          <button class="phrase">Where is the bathroom?</button>
+          <button class="phrase">How much does this cost?</button>
+          <button class="phrase">I need a doctor.</button>
+          <button class="phrase">Can you help me?</button>
+          <button class="phrase">I am lost.</button>
+        </div>
+      </div>
+
+      <p class="note">
+        Demo translator uses a built-in phrase mapping for common lines.
+        For production, connect a real translation API (Google / DeepL / LibreTranslate).
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Quick demo • Works offline for demo phrases • Uses browser speech synthesis</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
